@@ -17,4 +17,19 @@
 | id                | integer   | auto assigned                   |
 | player_white_id   | integer   | not null, foreign key, indexed  |
 | player_black_id   | integer   | not null, foreign key, indexed  |
+| time_start        | datetime  | not null                        |
+| time_end          | datetime  | not null                        |
+| moves             | text      | not null                        |
+| result            | string    | not null                        |
+
+## posts
+| column name       | data type | details                         |
+| ----------------- | --------- | ------------------------------- |
+| id                | integer   | auto assigned                   |
+| author_id         | integer   | not null, foreign key, indexed  |
+| post_type         | string    | not null                        |
+| content           | text      | not null                        |
+
+
+
 
