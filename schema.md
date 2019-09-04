@@ -11,7 +11,7 @@
 | created_at        | datetime  | not null                        |
 | updated_at        | datetime  | not null                        |
 
-## games
+## `games`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
 | id                | integer   | auto assigned                   |
@@ -22,7 +22,7 @@
 | moves             | text      | not null                        |
 | result            | string    | not null                        |
 
-## posts
+## `posts`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
 | id                | integer   | auto assigned                   |
