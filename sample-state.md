@@ -32,16 +32,16 @@
     timeBlack: 6:33,
     timeWhite: 2:45,
     gameSoFar: [
-      RNBQKBNRPPPPPPPP--------------------------------pppppppprnbqkbnr,
-      RNBQKBNRPPPPPPPP--------------------p-----------pppp-ppprnbqkbnr,
-      RNBQKBNRPPPP-PPP------------P-------p-----------pppp-ppprnbqkbnr,
-      RNBQKBNRPPPP-PPP------------P-------p--------n--pppp-ppprnbqkb-r,
-      R-BQKBNRPPPP-PPP--N---------P-------p--------n--pppp-ppprnbqkb-r,
-      R-BQKBNRPPPP-PPP--N---------P-----b-p--------n--pppp-ppprnbqk--r,
-      R-BQKBNRPPP--PPP--N--------PP-----b-p--------n--pppp-ppprnbqk--r,
-      R-BQKBNRPPP--PPP--N--------bP-------p--------n--pppp-ppprnbqk--r,
-      R-B-KBNRPPP--PPP--N--------QP-------p--------n--pppp-ppprnbqk--r,
-      R-B-KBNRPPP--PPP--N--------pP----------------n--pppp-ppprnbqk--r
+      'RNBQKBNRPPPPPPPP--------------------------------pppppppprnbqkbnr',
+      'RNBQKBNRPPPPPPPP--------------------p-----------pppp-ppprnbqkbnr',
+      'RNBQKBNRPPPP-PPP------------P-------p-----------pppp-ppprnbqkbnr',
+      'RNBQKBNRPPPP-PPP------------P-------p--------n--pppp-ppprnbqkb-r',
+      'R-BQKBNRPPPP-PPP--N---------P-------p--------n--pppp-ppprnbqkb-r',
+      'R-BQKBNRPPPP-PPP--N---------P-----b-p--------n--pppp-ppprnbqk--r',
+      'R-BQKBNRPPP--PPP--N--------PP-----b-p--------n--pppp-ppprnbqk--r',
+      'R-BQKBNRPPP--PPP--N--------bP-------p--------n--pppp-ppprnbqk--r',
+      'R-B-KBNRPPP--PPP--N--------QP-------p--------n--pppp-ppprnbqk--r',
+      'R-B-KBNRPPP--PPP--N--------pP----------------n--pppp-ppprnbqk--r'
     ] 
   }
 }
