@@ -7,7 +7,7 @@ CheckMatey, a clone of chess.com, is an online chess community. Each user has a 
 * Users can use a demo login to try the site
 * Logged out users can play against the computer, but cannot see other users or posts
 
-**3. Basic Posts (09/12/19, 1 days)**
+**3. Basic Posts (09/12/19, 1 day)**
 * Users can make basic posts to a feed on the main page
 * Users can edit or delete their own posts
 
