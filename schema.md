@@ -2,36 +2,36 @@
 ## `users`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | primary key, auto assigned      |
-| username          | string    | not null, unique, indexed       |
-| email             | string    | not null, unique, indexed       |
-| rating            | integer   | not null                        |
-| password_digest   | string    | not null                        |
-| session_token     | string    | not null, unique, indexed       |
-| created_at        | datetime  | not null                        |
-| updated_at        | datetime  | not null                        |
+| `id`              | integer   | primary key, auto assigned      |
+| `username`        | string    | not null, unique, indexed       |
+| `email`           | string    | not null, unique, indexed       |
+| `rating`          | integer   | not null                        |
+| `password_digest` | string    | not null                        |
+| `session_token`   | string    | not null, unique, indexed       |
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
 
 ## `games`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | primary key, auto assigned      |
-| player_white_id   | integer   | not null, foreign key, indexed  |
-| player_black_id   | integer   | not null, foreign key, indexed  |
-| time_start        | datetime  | not null                        |
-| time_end          | datetime  | not null                        |
-| moves             | text      | not null                        |
-| result            | string    | not null                        |
+| `id`              | integer   | primary key, auto assigned      |
+| `player_white_id` | integer   | not null, foreign key, indexed  |
+| `player_black_id` | integer   | not null, foreign key, indexed  |
+| `time_start`      | datetime  | not null                        |
+| `time_end`        | datetime  | not null                        |
+| `moves`           | text      | not null                        |
+| `result`          | string    | not null                        |
 
 ## `posts`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | primary key, auto assigned      |
-| author_id         | integer   | not null, foreign key, indexed  |
-| post_type         | string    | not null                        |
-| content           | text      | not null                        |
-| game_id           | integer   | foreign key                     |
-| start_move        | integer   |                                 |
-| end_move          | integer   |                                 |
+| `id`              | integer   | primary key, auto assigned      |
+| `author_id`       | integer   | not null, foreign key, indexed  |
+| `post_type`       | string    | not null                        |
+| `content`         | text      | not null                        |
+| `game_id`         | integer   | foreign key                     |
+| `start_move`      | integer   |                                 |
+| `end_move`        | integer   |                                 |
 
 
 
