@@ -5,7 +5,7 @@
 
 ### **`users`**
 * `GET /api/users` - returns all users
-* `GET /api/users/:id` - return one user
+* `GET /api/users/:id` - returns one user
 * `POST /api/users` - creates a new user
 * `DELETE /api/users/:id` - deletes the user account
 
