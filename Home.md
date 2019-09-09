@@ -2,5 +2,5 @@
 * [MVP List](https://github.com/phillllymon/checkMatey/wiki/mvp-list)
 * [Schema](https://github.com/phillllymon/checkMatey/wiki/schema)
 * [Sample State](https://github.com/phillllymon/checkMatey/wiki/sample-state)
-* [Frontend Routes and Components](https://github.com/phillllymon/checkMatey/wiki/****)
-* [Backend Routes](https://github.com/phillllymon/checkMatey/wiki/****)
+* [Frontend Routes and Components](https://github.com/phillllymon/checkMatey/wiki/frontend-routes-and-components)
+* [Backend Routes](https://github.com/phillllymon/checkMatey/wiki/backend-routes)
