@@ -19,5 +19,4 @@
 **`games`**
 * `GET /users/:id/games` - returns all games for the user with the specified :id
 * `GET /api/games` - returns all games
-* ` `
  
