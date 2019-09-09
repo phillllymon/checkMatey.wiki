@@ -10,6 +10,7 @@
 | `session_token`   | string    | not null, unique, indexed       |
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
+* index on `username, unique: true`
 
 ## `games`
 | column name       | data type | details                         |
