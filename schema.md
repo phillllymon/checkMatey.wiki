@@ -11,6 +11,8 @@
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 * index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `games`
 | column name       | data type | details                         |
@@ -22,6 +24,10 @@
 | `time_end`        | datetime  | not null                        |
 | `moves`           | text      | not null                        |
 | `result`          | string    | not null                        |
+* `player_white_id` references `users`
+* `player_black_id` references `users`
+* index on `player_white_id`
+* index on `player_black_id`
 
 ## `posts`
 | column name       | data type | details                         |
@@ -33,7 +39,9 @@
 | `game_id`         | integer   | foreign key                     |
 | `start_move`      | integer   |                                 |
 | `end_move`        | integer   |                                 |
-
+* `author_id` references `users`
+* `game_id` references `games`
+* index on `author_id`
 
 
 
