@@ -21,6 +21,8 @@
 * `DELETE /api/posts/:id` - deletes the specified post
 
 **`games`**
-* `GET /users/:id/games` - returns all games for the user with the specified :id
-* `GET /api/games` - returns all games
+* `GET /api/users/:id/games` - returns all games for the user with the specified :id
+* `GET /api/games/:id` - return the specified game
+* `POST /api/games` - creates a new game
+
  
