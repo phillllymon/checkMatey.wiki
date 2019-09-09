@@ -2,7 +2,7 @@
 ## `users`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | auto assigned                   |
+| id                | integer   | primary key, auto assigned      |
 | username          | string    | not null, unique, indexed       |
 | email             | string    | not null, unique, indexed       |
 | rating            | integer   | not null                        |
@@ -14,7 +14,7 @@
 ## `games`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | auto assigned                   |
+| id                | integer   | primary key, auto assigned      |
 | player_white_id   | integer   | not null, foreign key, indexed  |
 | player_black_id   | integer   | not null, foreign key, indexed  |
 | time_start        | datetime  | not null                        |
@@ -25,7 +25,7 @@
 ## `posts`
 | column name       | data type | details                         |
 | ----------------- | --------- | ------------------------------- |
-| id                | integer   | auto assigned                   |
+| id                | integer   | primary key, auto assigned      |
 | author_id         | integer   | not null, foreign key, indexed  |
 | post_type         | string    | not null                        |
 | content           | text      | not null                        |
