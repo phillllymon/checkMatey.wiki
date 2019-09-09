@@ -25,4 +25,4 @@ CheckMatey, a clone of chess.com, is an online chess community. Each user has a 
 **6. Games Posts (09/19/19, 2 days)**
 * Users can select a slice of any previous game to post for others to view
 
-**7. Production README (09/19/19, 0.5 days)
+**7. Production README (09/19/19, 0.5 days)**
