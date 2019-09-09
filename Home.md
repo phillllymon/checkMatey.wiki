@@ -1,5 +1,5 @@
 [CheckMatey Live Woo!](https://www.google.com)
-* [MVP List](https://github.com/phillllymon/checkMatey/wiki/****)
+* [MVP List](https://github.com/phillllymon/checkMatey/wiki/mvp-list)
 * [Schema](https://github.com/phillllymon/checkMatey/wiki/schema)
 * [Sample State](https://github.com/phillllymon/checkMatey/wiki/sample-state)
 * [Frontend Routes and Components](https://github.com/phillllymon/checkMatey/wiki/****)
