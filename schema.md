@@ -29,6 +29,10 @@
 | author_id         | integer   | not null, foreign key, indexed  |
 | post_type         | string    | not null                        |
 | content           | text      | not null                        |
+| game_id           | integer   | foreign key                     |
+| start_move        | integer   |                                 |
+| end_move          | integer   |                                 |
+
 
 
 
