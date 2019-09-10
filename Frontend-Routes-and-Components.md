@@ -23,3 +23,5 @@ These routes, defined in `App`, will render components:
   * `Profile`
     * `GameList`
       * `GameListItem`
+    * `PostList`
+      * `PostListItem`
