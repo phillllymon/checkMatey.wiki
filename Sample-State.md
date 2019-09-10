@@ -32,10 +32,16 @@
                 id: 1,
                 authorId: 2,
                 postType: 'plain',
-                content: 'Pretty nifty website Parker made here. So does it have any users?'
+                content: 'Pretty nifty website Parker made here:)'
             },
             2: {
                 id: 2,
+                authorId: 4,
+                postType: 'plain',
+                content: 'Uh, are there even any users here?'
+            },
+            3: {
+                id: 3,
                 authorId: 3,
                 postType: 'game_slice',
                 content: 'This opening was nuts. Guy creamed me.',
