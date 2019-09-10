@@ -15,6 +15,7 @@
 
 ### **`posts`**
 * `GET /api/posts` - returns all posts
+* `GET /api/users/:id/posts` - returns all posts from the specified user
 * `GET /api/posts/:id` - returns one post
 * `POST /api/posts` - creates a new post
 * `PATCH /api/posts/:id` - updates the specified post
