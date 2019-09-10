@@ -71,6 +71,7 @@
         }
     }
     errors: {
+        session: [],
         game: ["game abandoned"]
     }
     session: {
