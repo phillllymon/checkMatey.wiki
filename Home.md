@@ -1,4 +1,4 @@
-[CheckMatey Live Woo!](https://www.google.com)
+[CheckMatey Live Woo!](https://checkmatey.herokuapp.com)
 * [MVP List](https://github.com/phillllymon/checkMatey/wiki/mvp-list)
 * [Schema](https://github.com/phillllymon/checkMatey/wiki/schema)
 * [Sample State](https://github.com/phillllymon/checkMatey/wiki/sample-state)
