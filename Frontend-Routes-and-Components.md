@@ -6,9 +6,9 @@ The Components are organized as follows:
 These routes, defined in `App`, will render components:
 * `/`
   * `Splash` (if not logged in, redirect to `/home` if logged in)
-* `login`
+* `/login`
   * `LoginForm`
-* `signup`
+* `/signup`
   * `SignupForm`
 * `/home`
   * `NavBar`
