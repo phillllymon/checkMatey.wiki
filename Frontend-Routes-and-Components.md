@@ -5,11 +5,11 @@ The Components are organized as follows:
 
 These routes, defined in `App`, will render components:
 * `/`
-  * `Splash` (if not logged in, redirect to `/home` if logged in)
+  * `Splash` (if not logged in; redirect to `/home` if logged in)
 * `/login`
-  * `LoginForm`
+  * `LoginForm` (if not logged in; redirect to `/home` if logged in)
 * `/signup`
-  * `SignupForm`
+  * `SignupForm` (if not logged in; redirect to `/home` if logged in)
 * `/home`
   * `NavBar`
   * `Feed`
