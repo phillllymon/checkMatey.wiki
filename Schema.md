@@ -20,10 +20,9 @@
 | `id`              | integer   | primary key, auto assigned      |
 | `player_white_id` | integer   | not null, foreign key, indexed  |
 | `player_black_id` | integer   | not null, foreign key, indexed  |
-| `time_start`      | datetime  | not null                        |
-| `time_end`        | datetime  | not null                        |
 | `moves`           | text      | not null                        |
-| `result`          | string    | not null                        |
+| `winner`          | integer   | not null                        |
+| `ending`          | string    | not null                        |
 * `player_white_id` references `users`
 * `player_black_id` references `users`
 * index on `player_white_id`
