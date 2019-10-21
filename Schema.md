@@ -23,6 +23,8 @@
 | `moves`           | text      | not null                        |
 | `winner`          | integer   | not null                        |
 | `ending`          | string    | not null                        |
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
 * `player_white_id` references `users`
 * `player_black_id` references `users`
 * index on `player_white_id`
