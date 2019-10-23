@@ -16,13 +16,13 @@ CheckMatey, a clone of chess.com, is an online chess community. Each user has a 
 * Users can challenge other online users
 * Users can accept a challenge and play a match online
 * Games will affect the players' ratings
-* Users can see their past games and go through them move by move
+* Users can see a history of their past games
 
 ### **5. Games vs Computer (09/17/19, 1 day)**
 * Users, including logged out users, can practice against a computer player
-* Games against computer will not affect a user's rating, but will be saved for that user to view
+* Games against computer will not affect a user's rating
 
-### **6. Games Posts (09/19/19, 2 days)**
-* Users can select a slice of any previous game to post for others to view
+### **6. Sequence Posts (09/19/19, 2 days)**
+* Users can use a sandbox board to move pieces around, record a sequence of moves, and post that sequence for other users to view
 
 ### **7. Production README (09/19/19, 0.5 days)**
