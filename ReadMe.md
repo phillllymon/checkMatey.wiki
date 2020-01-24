@@ -93,6 +93,8 @@ The variable ```this.flipped``` determines which class the board div will have, 
           flex-direction: row-reverse;
       }
 ```
+This allows the user to seamlessly flip between these two views:
+![Splash Page](https://github.com/phillllymon/checkMatey/blob/master/app/assets/images/flipViews.png)
 * One technical challenge of this application was setting up the board for a multiplayer match in chess960. For regular chess, the game logic lives on the frontend and each player keeps a separate version of the game. Those versions are both updated when a player broadcasts a move on the game channel. However, since chess960 involves setting a random starting position for pieces, both players need a way to make sure they start with the same board. When a new game is started, this Ruby code is run on the backend, and the starting position is then broadcast to both players:
 
 ```ruby
