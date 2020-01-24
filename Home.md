@@ -1,5 +1,5 @@
 [CheckMatey Live Woo!](https://checkmatey.herokuapp.com)
-* [ReadMe](https://github.com/phillllymon/checkMatey/ReadMe.md)
+* [ReadMe](https://github.com/phillllymon/checkMatey/README.md)
 * [MVP List](https://github.com/phillllymon/checkMatey/wiki/mvp-list)
 * [Schema](https://github.com/phillllymon/checkMatey/wiki/schema)
 * [Sample State](https://github.com/phillllymon/checkMatey/wiki/sample-state)
